@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <style>
+    .t{font:700 54px 'Segoe UI',Arial,sans-serif;fill:#ffffff;opacity:0;animation:f 1.2s ease forwards}
+    .s{font:400 20px 'Segoe UI',Arial,sans-serif;fill:#ffffff;opacity:0;animation:f 1.2s .6s ease forwards}
+    @keyframes f{to{opacity:1}}
+  </style>
+  <rect width="800" height="200" fill="#0D1117"/>
+  <path fill="#F78419" opacity="0.45" d="M0 0H800V150C650 185 550 115 400 150C250 185 150 115 0 155Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 0H800V150C650 185 550 115 400 150C250 185 150 115 0 155Z;M0 0H800V160C650 125 550 190 400 160C250 130 150 190 0 145Z;M0 0H800V150C650 185 550 115 400 150C250 185 150 115 0 155Z"/>
+  </path>
+  <path fill="#F78419" d="M0 0H800V130C650 165 550 95 400 130C250 165 150 95 0 135Z">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0 0H800V130C650 165 550 95 400 130C250 165 150 95 0 135Z;M0 0H800V138C650 105 550 168 400 138C250 108 150 168 0 125Z;M0 0H800V130C650 165 550 95 400 130C250 165 150 95 0 135Z"/>
+  </path>
+  <text class="t" x="400" y="72" text-anchor="middle">Faker Al-Hajar</text>
+  <text class="s" x="400" y="108" text-anchor="middle">Computer Science Student • C# &amp; C++ Developer</text>
+</svg>

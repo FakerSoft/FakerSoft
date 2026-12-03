@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+  <rect width="800" height="110" fill="#0D1117"/>
+  <path fill="#F78419" opacity="0.45" d="M0 110V45C150 10 250 80 400 45C550 10 650 80 800 40V110Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 110V45C150 10 250 80 400 45C550 10 650 80 800 40V110Z;M0 110V35C150 70 250 5 400 35C550 65 650 5 800 50V110Z;M0 110V45C150 10 250 80 400 45C550 10 650 80 800 40V110Z"/>
+  </path>
+  <path fill="#F78419" d="M0 110V65C150 35 250 95 400 65C550 35 650 95 800 60V110Z">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0 110V65C150 35 250 95 400 65C550 35 650 95 800 60V110Z;M0 110V58C150 88 250 30 400 58C550 86 650 32 800 70V110Z;M0 110V65C150 35 250 95 400 65C550 35 650 95 800 60V110Z"/>
+  </path>
+</svg>
