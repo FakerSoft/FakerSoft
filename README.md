@@ -58,17 +58,7 @@
 </div>
 
 ---
-/*
-### 📂 More Projects
-| Project | Description | Tech |
-|---|---|---|
-| [TSPVisualSolver](https://github.com/FakerSoft/TSPVisualSolver) | Visual solver for the Traveling Salesman Problem | C# |
-| [NQueensSolver](https://github.com/FakerSoft/NQueensSolver) | N-Queens solver using backtracking | C# |
-| [Travel Agency Website](https://fakersoft.github.io/travel-agency-website/) | Responsive travel agency website (live) | HTML, CSS, JS |
-| [8086 Live Lab](https://github.com/FakerSoft/8086-live-lab) | Interactive 8086 assembly lab | TypeScript |
-| [Yemen Civilizations](https://github.com/FakerSoft/YemenCivilizations) | Website about Yemen's ancient civilizations | HTML |
-*/
----
+
 
 ### ⚙️ The Developer DNA (C#)
 ```csharp
