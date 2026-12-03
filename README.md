@@ -1,79 +1,35 @@
-<div align="center">
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=45&pause=1000&color=F78419&center=true&vCenter=true&width=800&lines=WELCOME+TO+MY+WORLD;I'M+FAKER+AL-HAJAR;FAKER+AL-HAJAR;WELCOME+VISITOR" alt="Faker Al-Hajar" />
+<!-- ===================== HEADER ===================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F78419,100:0D1117&height=220&section=header&text=Faker%20Al-Hajar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%E2%80%A2%20C%23%20%26%20C%2B%2B%20Developer&descSize=20&descAlignY=58" alt="Faker Al-Hajar" /> </p> <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=F78419&center=true&vCenter=true&width=700&lines=Computer+Science+Student+%40+Dhi+Qar;Solving+problems+with+algorithms;Building+apps+in+C%23+and+C%2B%2B;Designing+clean+UIs+in+Figma;One+commit+at+a+time+%F0%9F%9A%80" alt="Typing" /> </p> <p align="center"> <a href="https://t.me/faker_soft"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:fakrahmdalhjr@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://www.facebook.com/share/p/18CtXfkEL4/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a> <a href="https://www.instagram.com/fakeralhajar?igsh=MXF3Y3A0OHgzMjJwNg=="><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=FAKERSOFT&style=for-the-badge&color=F78419&label=VISITORS" /> </p> <!-- ===================== ABOUT ===================== --> <h2>🚀 About Me</h2> <table> <tr> <td width="58%" valign="top">
 
-  <p align="center">
-    📍 <b>Nasiriyah, Iraq</b> | 🎓 <b>University of Dhi Qar</b>
-  </p>
+I'm Faker, a second-year Computer Science student at the University of Dhi Qar 🇮🇶 who loves turning hard problems into clean, working code.
 
-  <p align="center">
-    <a href="https://t.me/faker_soft">
-      <img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-    </a>
-    <a href="mailto:fakrahmdalhjr@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-    <a href="https://www.facebook.com/share/p/18CtXfkEL4/">
-      <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-    </a>
-    <a href="https://www.instagram.com/fakeralhajar?igsh=MXF3Y3A0OHgzMjJwNg==">
-      <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=FAKERSOFT&style=for-the-badge&color=orange&label=VISITORS" />
-  </p>
-</div>
+🧠 Solving classic problems with algorithms (TSP, N-Queens, backtracking)
+💻 Building apps with C# and C++
+🌐 Shipping websites that are live on the internet
+🎨 Designing interfaces in Figma
+🐧 Living in the Linux terminal
+🌱 Currently exploring AI and DevOps
 
----
+💬 "Logic is the beginning of wisdom."
 
-### 🚀 Quick Summary
-<table align="center" border="0">
-  <tr>
-    <td width="55%" valign="top">
-      <h4>Hi, I'm Faker 👋</h4>
-      I am a second-year <b>Computer Science</b> student at the <b>University of Dhi Qar</b>. I'm a passionate Software Developer specializing in building high-performance applications with clean code and pixel-perfect designs.
-      <br><br>
-      • 💻 Mastery in <b>C++</b> and <b>C#</b> logic.<br>
-      • 🎨 Crafting modern experiences in <b>Figma</b>.<br>
-      • 🐧 <b>Linux</b> power user and terminal customizer.<br>
-      • ⚡ Constant learner in the world of <b>AI</b> and <b>DevOps</b>.
-    </td>
-    <td width="45%" align="center">
-      <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="250px" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 🛠️ Professional Toolbox
-<div align="center">
-
-  <img height="180em" src="https://streak-stats.demolab.com/?user=FAKERSOFT&theme=nord&hide_border=true&stroke=F78419&fire=F78419&ring=F78419" />
-
-  <!-- Hidden until github-readme-stats works again:
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FAKERSOFT&show_icons=true&theme=nord&hide_border=true&title_color=F78419&icon_color=F78419&text_color=ffffff&bg_color=0D1117" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAKERSOFT&layout=compact&theme=nord&hide_border=true&title_color=F78419&text_color=ffffff&bg_color=0D1117" />
-  -->
-
-</div>
-
----
-
-
-### ⚙️ The Developer DNA (C#)
-```csharp
-public class FakerAhmed {
-    public string Status    => "Pushing Code to Production";
+</td> <td width="42%" align="center"> <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="260" /> </td> </tr> </table> <!-- ===================== TECH STACK ===================== --> <h2>🛠️ Tech Stack</h2> <p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts&perline=6" /> </a> <br/><br/> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=git,github,linux,figma,vscode,visualstudio&perline=6" /> </a> </p> <!-- ===================== PROJECTS ===================== --> <h2>🌟 Featured Projects</h2> <table> <tr> <td width="50%" valign="top"> <h3>🌍 <a href="https://github.com/FakerSoft/travel-agency-website">Travel Agency Website</a></h3> <p>A responsive website for a travel agency, live on GitHub Pages.</p> <a href="https://fakersoft.github.io/travel-agency-website/"><img src="https://img.shields.io/badge/Live_Demo-F78419?style=flat-square&logo=googlechrome&logoColor=white" /></a> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> </td> <td width="50%" valign="top"> <h3>🗺️ <a href="https://github.com/FakerSoft/TSPVisualSolver">TSP Visual Solver</a></h3> <p>Visualizes solutions to the Traveling Salesman Problem step by step.</p> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/Algorithms-0D1117?style=flat-square&logo=thealgorithms&logoColor=white" /> </td> </tr> <tr> <td width="50%" valign="top"> <h3>♛ <a href="https://github.com/FakerSoft/NQueensSolver">N-Queens Solver</a></h3> <p>Solves the N-Queens puzzle using backtracking.</p> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/Backtracking-0D1117?style=flat-square&logo=thealgorithms&logoColor=white" /> </td> <td width="50%" valign="top"> <h3>🔬 <a href="https://github.com/FakerSoft/8086-live-lab">8086 Live Lab</a></h3> <p>An interactive lab for 8086 assembly.</p> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Assembly-654FF0?style=flat-square&logo=assemblyscript&logoColor=white" /> </td> </tr> </table> <!-- ===================== STATS ===================== --> <h2>📊 GitHub Activity</h2> <p align="center"> <img src="https://streak-stats.demolab.com/?user=FAKERSOFT&theme=nord&hide_border=true&stroke=F78419&fire=F78419&ring=F78419&background=0D1117" alt="Streak" /> </p> <p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FakerSoft/FakerSoft/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FakerSoft/FakerSoft/output/github-snake.svg" /> <img alt="Contribution snake" src="https://raw.githubusercontent.com/FakerSoft/FakerSoft/output/github-snake-dark.svg" /> </picture> </p> <!-- ===================== DEVELOPER DNA ===================== --> <h2>⚙️ The Developer DNA</h2>
+csharp
+public class FakerAlHajar
+{
+    public string Role      => "Computer Science Student";
     public string Education => "University of Dhi Qar";
     public string Location  => "Nasiriyah, Iraq";
+    public string[] Stack   => new[] { "C#", "C++", "HTML", "CSS", "JS", "Figma", "Linux" };
     public string Motto     => "Logic is the beginning of wisdom.";
-    
-    public void Work() {
-        while (alive) {
-            WriteEfficientCode();
-            DesignUserExperience();
+
+    public void Work()
+    {
+        while (IsAlive)
+        {
+            SolveProblems();
+            WriteCleanCode();
+            git.Push();
             LearnSomethingNew();
         }
     }
 }
-```
+<!-- ===================== FOOTER ===================== --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F78419&height=120&section=footer" /> </p>
