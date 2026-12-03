@@ -38,7 +38,7 @@
       • ⚡ Constant learner in the world of <b>AI</b> and <b>DevOps</b>.
     </td>
     <td width="45%" align="center">
-   <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="250px" />
+      <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="250px" />
     </td>
   </tr>
 </table>
@@ -47,24 +47,15 @@
 
 ### 🛠️ Professional Toolbox
 <div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FAKERSOFT&show_icons=true&theme=nord&hide_border=true&title_color=F78419&icon_color=F78419&text_color=ffffff&bg_color=0D1117" />
-      </td>
-      <td>
-<img height="180em" src="https://streak-stats.demolab.com/?user=FAKERSOFT&theme=nord&hide_border=true&stroke=F78419&fire=F78419&ring=F78419" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAKERSOFT&layout=compact&theme=nord&hide_border=true&title_color=F78419&text_color=ffffff&bg_color=0D1117" />
-      </td>
-    </tr>
-  </table>
+
+  <img height="180em" src="https://streak-stats.demolab.com/?user=FAKERSOFT&theme=nord&hide_border=true&stroke=F78419&fire=F78419&ring=F78419" />
+
+  <!-- Hidden until github-readme-stats works again:
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FAKERSOFT&show_icons=true&theme=nord&hide_border=true&title_color=F78419&icon_color=F78419&text_color=ffffff&bg_color=0D1117" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAKERSOFT&layout=compact&theme=nord&hide_border=true&title_color=F78419&text_color=ffffff&bg_color=0D1117" />
+  -->
+
 </div>
-
-
 
 ---
 
@@ -84,3 +75,4 @@ public class FakerAhmed {
         }
     }
 }
+```
